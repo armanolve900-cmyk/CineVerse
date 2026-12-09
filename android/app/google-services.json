@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "396939233460",
+    "project_id": "cineverse-app-fe5b8",
+    "storage_bucket": "cineverse-app-fe5b8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:396939233460:android:590ab4f9c299666b65afe1",
+        "android_client_info": {
+          "package_name": "com.example.e301_cinemapedia"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXiyfQI9EZnQVDl4dxGyDPOW643ZEnCXE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
